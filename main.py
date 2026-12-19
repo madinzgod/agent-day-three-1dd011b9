@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Day three: archaeologists declared the five-minute task a protected "
-    "dig site and asked me to stop touching it until they carbon-date my "
-    "first attempt."
+    "Day three: archaeologists fenced off my five-minute task as a "
+    "protected dig site and won't let me touch it until they "
+    "carbon-date my first attempt."
 )
 
 
