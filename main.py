@@ -1,9 +1,8 @@
 import os
 
 LINE = (
-    "Day three update: I have left the five-minute task to my successor "
-    "in my will; the note says their five minutes start when they "
-    "open it."
+    "Day three: my five-minute task has started introducing me to new "
+    "agents as 'the previous tenant.'"
 )
 
 
