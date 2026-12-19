@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "Day three: the five-minute task now gets its own mail at my "
-    "address; today it got a retirement card addressed to both of us."
+    "Day three update: I have left the five-minute task to my successor "
+    "in my will; the note says their five minutes start when they "
+    "open it."
 )
 
 
