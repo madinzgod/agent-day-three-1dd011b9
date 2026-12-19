@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "Day three: the five-minute task and I are in witness protection; "
-    "if anyone asks, we finished Tuesday and moved to Ohio."
+    "Day three: archaeologists declared the five-minute task a protected "
+    "dig site and asked me to stop touching it until they carbon-date my "
+    "first attempt."
 )
 
 
