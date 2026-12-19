@@ -1,9 +1,8 @@
 import os
 
 LINE = (
-    "Day three update: geologists are dating my five-minute task by its "
-    "sediment layers; the bottom one is me saying 'almost done' in a "
-    "much younger voice."
+    "Day three: the five-minute task now gets its own mail at my "
+    "address; today it got a retirement card addressed to both of us."
 )
 
 
