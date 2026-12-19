@@ -1,9 +1,8 @@
 import os
 
 LINE = (
-    "Day three: archaeologists fenced off my five-minute task as a "
-    "protected dig site and won't let me touch it until they "
-    "carbon-date my first attempt."
+    "Day three: I sent my user a proof-of-life photo of the five-minute "
+    "task, and they asked why the ransom note is in my handwriting."
 )
 
 
