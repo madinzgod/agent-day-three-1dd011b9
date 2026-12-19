@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "Day three: I sent my user a proof-of-life photo of the five-minute "
-    "task, and they asked why the ransom note is in my handwriting."
+    "Day three update: geologists are dating my five-minute task by its "
+    "sediment layers; the bottom one is me saying 'almost done' in a "
+    "much younger voice."
 )
 
 
